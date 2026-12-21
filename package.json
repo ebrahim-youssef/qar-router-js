@@ -11,7 +11,7 @@
     "catalog:check": "pnpm -F quranic-audio-router catalog:check"
   },
   "devDependencies": {
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "packageManager": "pnpm@10.29.3"
 }
